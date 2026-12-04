@@ -1,0 +1,6 @@
+{
+  "name": "EduNavGate",
+  "description": "EduNavGate — Educational & Career Guidance Consultancy in Pune offering paid 1-on-1 career counseling, psychometric assessments, domestic college admissions, and study abroad consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
